@@ -1,0 +1,14 @@
+{
+  "A-B_base": 0.8271,
+  "A-B+_base": 0.8261,
+  "A-C_base": 0.7586,
+  "B-B+_base": 0.74445,
+  "B-C_base": 0.67885,
+  "B+-C_base": 0.6793,
+  "A-B_raised": 0.98465,
+  "A-B+_raised": 0.9827,
+  "A-C_raised": 0.5863,
+  "B-B+_raised": 0.96915,
+  "B-C_raised": 0.5767,
+  "B+-C_raised": 0.5751
+}

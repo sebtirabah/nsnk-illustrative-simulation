@@ -1,0 +1,12 @@
+{
+  "SEED": 20261227,
+  "TAU": 0.05,
+  "V_ALT": 0.45,
+  "LAMBDA": 3.0,
+  "FEEDBACK_PEN": 0.3,
+  "K_MAX": 6,
+  "NOISE": 0.03,
+  "N_TRIALS": 20000,
+  "W_BASE": 0.02,
+  "W_RAISED": 0.1
+}

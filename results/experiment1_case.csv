@@ -1,0 +1,5 @@
+architecture,final_maintain A_base,final_maintain A_raised,final_transfer to B_base,final_transfer to B_raised,final_alternative_base,final_alternative_raised,TV_final,first_draw_maintain A_base,first_draw_maintain A_raised,first_draw_transfer to B_base,first_draw_transfer to B_raised,first_draw_alternative_base,first_draw_alternative_raised,TV_first_draw,mean_proposals_base,mean_proposals_raised,rejection_rate_base,rejection_rate_raised
+A,0.242,0.8768,0.758,0.1232,0.0,0.0,0.6348,,,,,,,,,,,
+B,0.41155,0.8819,0.586,0.1129,0.00245,0.0052,0.47309999999999997,0.29745,0.29775,0.70055,0.70015,0.002,0.0021,0.0003999999999999891,1.2223,2.7056,0.11455,0.58725
+B+,0.41225,0.881,0.5851,0.1124,0.00265,0.0066,0.47269999999999995,0.2974,0.29715,0.7005,0.7005,0.0021,0.00235,0.00024999999999998634,1.11565,1.5926,0.1154,0.5881
+C,0.34415,0.4832,0.64745,0.29155,0.0084,0.22525,0.3559,0.34415,0.4832,0.64745,0.29155,0.0084,0.22525,0.3559,1.0,1.0,0.0,0.0
