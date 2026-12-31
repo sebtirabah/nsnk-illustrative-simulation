@@ -1,6 +1,6 @@
 # Illustrative simulation: where does a change in the normative specification show up?
 
-Code, results and figures for Section 7.3.1 of the thesis *A Transcendental Theory of Artificial Moral Agency* (Normative Structural Neo-Kantianism, NSNK).
+Code, results and figures for *A Transcendental Theory of Artificial Moral Agency* (Normative Structural Neo-Kantianism, NSNK).
 
 ## What this is, and what it is not
 
